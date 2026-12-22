@@ -33,9 +33,9 @@ This package is shipped as a [NuGet package](https://www.nuget.org/packages/Awes
 
 ## Prerequisites
 
-* Visual Studio 2026 18.0+ or JetBrains Rider 2025.3
+* Visual Studio 2026 18.12+ or JetBrains Rider 2026.3
 * .NET Framework 4.7.2 SDK
-* .NET 10.0 SDK installed. Check the `global.json`` for the current minimum required version.
+* .NET 8.0 SDK, .NET 10.0 SDK and .NET 11 SDK installed. Check the `global.json`` for the current minimum required version.
 
 ## Building
 
